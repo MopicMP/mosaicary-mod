@@ -1,6 +1,6 @@
 # Mosaicary
 
-A skin wardrobe for Minecraft. Browse the skin catalogue of [mosaicary.com](https://mosaicary.com) in the game, see each skin on the player model, and wear it in one click.
+A skin wardrobe for Minecraft. Browse the skin catalogue of [mosaicary.com](https://mosaicary.com/skins) in the game, see each skin on the player model, and wear it in one click. To paint a skin of your own, there is a [skin editor](https://mosaicary.com/tools/editor) on the site.
 
 For Minecraft 26.3, 1.21.11 and 1.21.1 on **Fabric** and **NeoForge**, and 1.20.1, 1.19.2, 1.18.2 and 1.16.5 on **Fabric** and **Forge**. [Русский](#русский)
 
@@ -81,7 +81,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 # Русский
 
-Гардероб скинов для Minecraft. Каталог скинов с [mosaicary.com](https://mosaicary.com) прямо в игре: посмотреть скин на модели игрока и надеть его одним нажатием.
+Гардероб скинов для Minecraft. Каталог скинов с [mosaicary.com](https://mosaicary.com/ru/skins) прямо в игре: посмотреть скин на модели игрока и надеть его одним нажатием. Нарисовать свой скин можно в [редакторе скинов](https://mosaicary.com/ru/tools/editor) на сайте.
 
 Для Minecraft 26.3, 1.21.11 и 1.21.1 на **Fabric** и **NeoForge** и для 1.20.1, 1.19.2, 1.18.2 и 1.16.5 на **Fabric** и **Forge**.
 
